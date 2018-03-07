@@ -1,1 +1,1 @@
-* [ ] [Redis]()
+* [学习&复习](https://github.com/DistChen/distchen.github.io/wiki/%E5%AD%A6%E4%B9%A0&%E5%A4%8D%E4%B9%A0)

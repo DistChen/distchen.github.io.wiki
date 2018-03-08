@@ -1,1 +1,7 @@
-Welcome to the distchen.github.io wiki!
+- [JAVA](https://github.com/DistChen/distchen.github.io/labels/java)
+     * [ ] [设计模式](https://github.com/DistChen/distchen.github.io/labels/java)
+- [DB](https://github.com/DistChen/distchen.github.io/labels/DB)
+     - [RDB](https://github.com/DistChen/distchen.github.io/labels/RDB)
+     - [NoSQL](https://github.com/DistChen/distchen.github.io/labels/NoSQL)
+          * [ ] [Redis](https://github.com/DistChen/distchen.github.io/labels/Redis)
+     - [Graph DB](https://github.com/DistChen/distchen.github.io/labels/GraphDB)

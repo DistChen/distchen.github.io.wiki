@@ -4,4 +4,5 @@
      - [关系数据库](https://github.com/DistChen/distchen.github.io/labels/RDB)
      - [非关系数据库](https://github.com/DistChen/distchen.github.io/labels/NoSQL)
           * [ ] [Redis](https://github.com/DistChen/distchen.github.io/labels/Redis)
+              * [ ] [Sentinel](https://github.com/DistChen/distchen.github.io/labels/Sentinel)
      - [图形数据库](https://github.com/DistChen/distchen.github.io/labels/GraphDB)
